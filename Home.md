@@ -22,6 +22,7 @@ Blockchain Payment Record Image:
 
 
 
+![Uploading 2.png…]()
 
 
 
