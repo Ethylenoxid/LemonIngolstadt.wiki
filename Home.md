@@ -51,6 +51,7 @@ http://38.242.241.22/inscription/6cf48bf6251d3375eece1a1da3a202925e5f7ac5e0bdc5e
 
 
 Seller named “Florian” Blockchain ID:
+
 ![4](https://github.com/Ethylenoxid/LemonIngolstadt/assets/116870399/664bdc30-c534-469a-8ca2-19ab00d6de8e)
 
 
@@ -60,4 +61,5 @@ Blockchain verification of Buyer named “Ankit” Blockchain ID link:
 http://38.242.241.22/inscription/2e4e01f0afdca2786cc4ffe829000111532b84ff3bf5e1bc9b361b96a92431dci0 
 
 Buyer named “Ankit” Blockchain ID:
+
 ![5](https://github.com/Ethylenoxid/LemonIngolstadt/assets/116870399/85b242cc-5691-4826-acf1-4e6f3bf100b4)
